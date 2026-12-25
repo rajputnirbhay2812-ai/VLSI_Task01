@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"Output = 1 for case T08 (reset=0, enable=1, input_a=1, input_b=1)","Output = 1 verified in working-truth-table.csv",PASS,evidence/t01_normal_input.png
+T02,Missing or empty input,"Flagged as undefined/invalid; no silent replacement with 0","Missing input_a flagged in working copy review",PASS,evidence/t02_missing_input.png
+T03,Constraint violation,"Rejected/flagged for non-binary value (e.g., input_a=2 violates 1-bit rule)","Flagged as out-of-range in validation check",PASS,evidence/t03_constraint_violation.png

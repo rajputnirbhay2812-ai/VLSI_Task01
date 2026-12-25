@@ -1,0 +1,17 @@
+case_id,reset,enable,input_a,input_b,expected_output,functional_state
+T01,0,0,0,0,0,Disabled (enable=0)
+T02,0,0,0,1,0,Disabled (enable=0)
+T03,0,0,1,0,0,Disabled (enable=0)
+T04,0,0,1,1,0,Disabled (enable=0)
+T05,0,1,0,0,0,Enabled; AND condition false
+T06,0,1,0,1,0,Enabled; AND condition false
+T07,0,1,1,0,0,Enabled; AND condition false
+T08,0,1,1,1,1,Enabled; AND condition true (1 & 1 = 1)
+T09,1,0,0,0,0,Active-High Reset (reset=1)
+T10,1,0,0,1,0,Active-High Reset (reset=1)
+T11,1,0,1,0,0,Active-High Reset (reset=1)
+T12,1,0,1,1,0,Active-High Reset (reset=1)
+T13,1,1,0,0,0,Active-High Reset overrides enable
+T14,1,1,0,1,0,Active-High Reset overrides enable
+T15,1,1,1,0,0,Active-High Reset overrides enable
+T16,1,1,1,1,0,Active-High Reset overrides enable & inputs
